@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Editor workspaces (uncommented for PyCharm & VS Code)
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Databases & large raw datasets
+*.sqlite
+*.db
+*.parquet
+raw_data/
