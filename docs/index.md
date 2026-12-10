@@ -2,7 +2,7 @@
 
 Aspiring **Data Analyst** with a foundation in **IT Automation, Python, Linux/Bash, and SQL**. Below is a summary of selected projects, their objectives, and measurable outcomes—with direct links to the underlying scripts and queries.
 
-[Browse Full Repository](https://github.com/lvazmecheng/data-science-and-automation){: .btn }
+[Browse Full Repository](https://github.com/lvazmecheng/data-science-and-automation)
 
 ---
 
@@ -30,9 +30,9 @@ Aspiring **Data Analyst** with a foundation in **IT Automation, Python, Linux/Ba
 
 ## Background & Credentials
 * **Google IT Automation with Python Professional Certificate:** Python scripting, file/log automation, Linux CLI, Git.
-* **SQL & Analytics Training:** SQLBolt, Mode SQL, and the Google Data Analytics Certificate.
+* **SQL & Analytics Training:** SQLBolt.
 
 ## Contact & Links
-[Github](https://github.com/lvazmecheng){: .btn} 
+### **[Github](https://github.com/lvazmecheng)**
 
-[Linkedin](https://linkedin.com/in/lucas-vaz-3b3b10b3){: .btn}
+### **[Linkedin](https://linkedin.com/in/lucas-vaz-3b3b10b3)**

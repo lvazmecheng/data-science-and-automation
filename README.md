@@ -2,6 +2,8 @@
 
 Hi, I'm **Lucas Vaz** — an aspiring **Data Analyst** with a foundation in **IT Automation, Python, Linux/Bash, and SQL**.
 
+🌐 **Featured Portfolio Website:** [View Curated Projects on GitHub Pages](https://lvazmecheng.github.io/data-science-and-automation/)
+
 ---
 
 ## About This Repository
